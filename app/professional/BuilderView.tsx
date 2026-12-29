@@ -17,15 +17,20 @@ const focus = [
   "Hybrid Delivery (Agile, Waterfall, EOS)",
 ]
 
+// Work history, newest first. Titles, dates and bullets match the resume and the
+// LinkedIn Experience section, so change all three together.
 const experience = [
   {
-    company: "CornerStone Labs",
-    role: "Founder & Forward Deployed Product Engineer",
-    period: "2020 - Present",
+    company: "ZenPest Solutions",
+    role: "Operations Officer, Product & AI (Part-time)",
+    period: "Nov 2026 - Present",
     bullets: [
-      "Founded and run an AI workflow and technology consulting practice for small and mid-sized businesses, and do the discovery, design, and build work myself.",
-      "Audit how client teams actually get work done, map the current state, and design future-state workflows that replace manual steps and outdated systems with AI automation and modern web tools.",
-      "Write the requirements, diagrams, and documentation for each build, then ship it with Claude Code, GitHub, and Vercel.",
+      "Handle product and operations for a small pest control company, covering the website, internal tools, AI workflows, and daily scheduling.",
+      "Rebuilt the company website and still manage and host it.",
+      "Built an internal hub that brings leads, collections, service agreements, and to-dos into one place.",
+      "Set up an AI lead workflow that adds new commercial prospects each week.",
+      "Designed and built a new-homeowner postcard system using public property sales data, now being prepared for testing.",
+      "Plan technician routes, onboard customers, and handle calls, texts, and emails.",
     ],
   },
   {
@@ -37,15 +42,26 @@ const experience = [
     ],
   },
   {
+    company: "CornerStone Labs",
+    role: "Founder & Forward Deployed Product Engineer",
+    period: "2020 - Present",
+    bullets: [
+      "Run an AI workflow and technology consulting practice for small and mid-sized businesses, handling discovery, design, and build.",
+      "Map how client teams work today, then design AI automations and web tools to replace manual steps.",
+      "Write requirements and documentation for each build and ship it with Claude Code, GitHub, and Vercel.",
+    ],
+  },
+  {
     company: "RevStar",
     role: "Sr. Data and AI Product Manager",
-    period: "2025 - 2026",
+    period: "Aug 2025 - Aug 2026",
     bullets: [
-      "Served as the bridge between client stakeholders and engineering across a $1M+ portfolio of software and AI engagements, leading 10+ people across full-stack, front-end, back-end, AI engineering, and DevOps.",
-      "Authored 40+ SOWs and PRDs, turning ambiguous business asks into scoped epics, user stories, and acceptance criteria that moved from signed contract to sprint without rework.",
-      "Ran sprint planning, backlog refinement, and release planning across parallel programs, tracking risks, dependencies, and budget burn against contracted hours.",
-      "Built intake and scoping workflows, governance gates, SOPs, and PM training documentation adopted across the delivery organization.",
-      "Used Claude Code, custom GPTs, and MCP integrations to prototype concepts and speed up requirements and documentation before committing engineering capacity.",
+      "Managed a $1M+ portfolio of software and AI client projects, leading 10+ people across full-stack, front-end, back-end, AI engineering, and DevOps.",
+      "Wrote 40+ SOWs and PRDs, turning loose client requests into scoped epics, user stories, and acceptance criteria.",
+      "Ran sprint, backlog, and release planning across parallel programs while tracking risks, dependencies, and budget burn against contracted hours.",
+      "Built intake workflows, governance gates, SOPs, and PM training adopted across the delivery organization.",
+      "Prototyped concepts with Claude Code, custom GPTs, and MCP integrations before committing engineering time.",
+      "Presented delivery KPIs to clients and executives in QBRs and briefings.",
     ],
   },
   {
@@ -53,9 +69,10 @@ const experience = [
     role: "IT Modernization Transformation Project & Portfolio Manager (Contract via Insight Global)",
     period: "2025",
     bullets: [
-      "Led the ServiceNow STEP modernization program, introducing custom catalog items, intake forms, and analytics dashboards that modernized incident and request lifecycle management.",
-      "Mapped current-state intake workflows and redesigned SOPs and change management processes, increasing ServiceNow ITSM adoption across business units.",
-      "Managed two enterprise portfolios (Reporting and Device Management), building KPI tracking and executive dashboards in Excel and ServiceNow Platform Analytics.",
+      "Led the ServiceNow STEP modernization program, adding custom catalog items, intake forms, and analytics dashboards for incident and request management.",
+      "Managed two enterprise portfolios, Reporting and Device Management, and built the KPI tracking and dashboards leadership used to follow them.",
+      "Redesigned intake workflows, SOPs, and change management processes, increasing ServiceNow adoption across business units.",
+      "Guided work with IT, PMO, and Customer Experience teams from requirements through UAT and go-live.",
     ],
   },
   {
@@ -63,9 +80,10 @@ const experience = [
     role: "IT Transformation Project Manager, Business & Process Integration (Contract via Kelly SET&T)",
     period: "2022 - 2025",
     bullets: [
-      "Directed IT and process integration through the PGT Innovations and NewSouth Window acquisitions, aligning legacy systems, data, SOPs, and workflows across seven business functions.",
-      "Facilitated alignment workshops with IT, Finance, HR, Customer Service, Sales, Production, and Operations to standardize processes and remove duplicate workflows.",
-      "Designed SharePoint automation, reporting dashboards, and process documentation that gave leadership real visibility into transformation progress.",
+      "Directed IT and process integration through the PGT Innovations and NewSouth Window acquisitions, aligning systems, data, and workflows across seven business functions.",
+      "Led workshops with IT, Finance, HR, Customer Service, Sales, Production, and Operations to standardize processes and remove duplicate work.",
+      "Ran sprint planning, backlog management, and cross-team delivery across concurrent transformation workstreams.",
+      "Designed SharePoint automation and reporting dashboards that showed leadership where the transformation stood.",
     ],
   },
 ]
@@ -77,9 +95,10 @@ const earlier = [
   { company: "Puelo's Concrete | Carja Construction", role: "Junior Project Manager", period: "2018 - 2020", text: "Coordinated multiple concrete construction projects, optimized labor and material scheduling to cut delays, and served as the liaison between field crews, vendors, and leadership to keep projects on time and on budget." },
 ]
 
+// Graduation years are left off on purpose.
 const education = [
-  { school: "University of South Florida", degree: "MS, Artificial Intelligence & Business Analytics", year: "2025" },
-  { school: "University of South Florida", degree: "BS, Information Technology", year: "2020" },
+  { school: "University of South Florida", degree: "MS, Artificial Intelligence & Business Analytics" },
+  { school: "University of South Florida", degree: "BS, Information Technology" },
 ]
 
 const certificates = "Project Management Foundations · Agile Foundations · AI Foundations: Machine Learning · Wireshark Essential Training"
@@ -138,10 +157,10 @@ export default function BuilderView() {
           <span className="text-[var(--accent-red)]">AI</span>
         </p>
         <p className={`mt-2 text-sm font-medium uppercase tracking-[0.15em] ${t.faint}`}>
-          Product, Program &amp; Project Leader · Forward Deployed Product Engineer · Founder · Tampa Bay
+          Product, Project &amp; Program Manager · Forward Deployed Product Engineer · Founder · Tampa Bay
         </p>
         <p className={`mt-6 max-w-3xl text-lg leading-relaxed ${t.lead}`}>
-          A product leader, people leader, and founder who has sat in a lot of chairs. Over the past decade I&apos;ve managed products, programs, and projects across enterprise IT, financial services, SaaS, and AI, led cross-functional teams across every engineering discipline, and built businesses of my own. I started as a developer and data analyst, so I&apos;m as comfortable building hands-on as I am leading a team or briefing executives. I founded CornerStone Labs, teach through TGT Academy, and serve in the Army National Guard. Master&apos;s in AI &amp; Business Analytics from USF.
+          A product leader, people leader, and founder who has sat in a lot of chairs. Over the past decade I&apos;ve managed products, programs, and projects across enterprise IT, financial services, SaaS, and AI, led cross-functional teams across every engineering discipline, and built businesses of my own. I started as a developer and data analyst, so I&apos;m as comfortable building hands-on as I am leading a team or briefing executives. I founded CornerStone Labs, handle product and operations at ZenPest Solutions, teach through TGT Academy, and currently serve in the Army National Guard. Master&apos;s in AI &amp; Business Analytics from USF.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="/connect"
@@ -200,10 +219,10 @@ export default function BuilderView() {
             <div>
               <p className={`mb-5 ${t.kicker}`}>Education</p>
               <div className="flex flex-col gap-4">
-                {education.map(({ school, degree, year }) => (
+                {education.map(({ school, degree }) => (
                   <div key={degree}>
                     <p className="font-display text-base font-semibold">{degree}</p>
-                    <p className={`mt-1 text-sm ${t.muted}`}>{school} · {year}</p>
+                    <p className={`mt-1 text-sm ${t.muted}`}>{school}</p>
                   </div>
                 ))}
               </div>
