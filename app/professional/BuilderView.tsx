@@ -35,10 +35,10 @@ const experience = [
   },
   {
     company: "Army National Guard",
-    role: "IT Systems Specialist (25H)",
-    period: "2026 - Present",
+    role: "Network Communication Systems Specialist (25H, Part-time)",
+    period: "Jul 2026 - Present",
     bullets: [
-      "Serve as an IT Systems Specialist in a mission-critical military environment, maintaining network infrastructure and applying IT security protocols in support of operational readiness.",
+      "Currently serving and attending regular drill.",
     ],
   },
   {
